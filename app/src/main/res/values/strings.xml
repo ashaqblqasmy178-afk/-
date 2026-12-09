@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">اسحاق</string>
+    <string name="game_subtitle">سباق الفضاء ثلاثي الأبعاد</string>
+    <string name="play_now">ابدأ الرحلة</string>
+    <string name="play_again">العب مجدداً</string>
+    <string name="resume_game">استئناف</string>
+    <string name="main_menu">القائمة الرئيسية</string>
+    <string name="paused_title">اللعبة متوقفة</string>
+    <string name="game_over_title">تحطمت المركبة!</string>
+    <string name="score_label">النقاط</string>
+    <string name="best_score_label">أفضل نتيجة</string>
+    <string name="crystals_label">البلورات</string>
+    <string name="wave_label">المرحلة</string>
+    <string name="speed_label">السرعة</string>
+    <string name="combo_prefix">x</string>
+    <string name="shield_active">درع نشط</string>
+    <string name="boost_active">سرعة فائقة</string>
+    <string name="controls_title">طريقة التحكم</string>
+    <string name="control_drag">سحب الشاشة</string>
+    <string name="control_buttons">أزرار الاتجاه</string>
+    <string name="sound_title">المؤثرات الصوتية</string>
+    <string name="sound_on">مفعّل</string>
+    <string name="sound_off">صامت</string>
+    <string name="hint_drag">اسحب يميناً ويساراً للتحكم • اضغط للقفز</string>
+    <string name="hint_buttons">استخدم الأزرار لتفادي العقبات والقفز فوق الحواجز</string>
+    <string name="jump_action">قفز</string>
+    <string name="steer_left_desc">تحريك لليسار</string>
+    <string name="steer_right_desc">تحريك لليمين</string>
+    <string name="pause_desc">إيقاف مؤقت</string>
+    <string name="sound_toggle_desc">تبديل الصوت</string>
+    <string name="banner_desc">صورة المركبة الفضائية في لعبة اسحاق</string>
+    <string name="ship_select_title">اختر طراز المركبة</string>
+    <string name="ship_cyan">صقر السيان</string>
+    <string name="ship_crimson">سهم الليزر</string>
+    <string name="ship_gold">نجم الذهب</string>
+</resources>

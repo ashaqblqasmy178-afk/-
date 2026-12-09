@@ -1,0 +1,6 @@
+{
+  "name": "اسحاق",
+  "description": "لعبة أركيد ثلاثية الأبعاد سريعة الإيقاع لقيادة مركبة فضائية وتفادي العقبات وجمع البلورات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
